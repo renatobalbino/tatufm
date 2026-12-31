@@ -15,18 +15,7 @@
 
 *Tatu* is Portuguese for armadillo: it digs through your folders and it wears armor.
 
-```
-╭ [2] Places ──────╮╭ [1] ~ ─────────────────────────╮╭ Content  Info  Usage ──╮
-│ ~ Home           ││   Name           Size ↓        ││ projects               │
-│ / Root           ││ ! .config/       1.2G ━━━━━━━━ ││ 824M · drwxr-xr-x      │
-│ ♻ Trash          ││   projects/      824M ━━━━━─── ││ ────────────────────── │
-│ ⚙ Package caches ││ ⊘ .ssh/           16K ──────── ││   610M ━━━━━━━━ target │
-╰──────────────────╯│   notes.md       4.0K ──────── ││   214M ━━━───── assets │
-╭ [3] Bookmarks ───╮│                                ││                        │
-╭ [4] Disks ───────╮│                                ││                        │
-╰──────────────────╯╰ 4 items · 2.0G ────────────────╯╰────────────────────────╯
- ? Help   : Commands   Tab Panels   Space Mark   y Copy   d Trash   q Quit
-```
+![tatu showing a project folder, with the places, bookmarks and disks panels on the left and a preview on the right](docs/screenshot.png)
 
 ## Features
 

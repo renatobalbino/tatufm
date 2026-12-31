@@ -9,7 +9,7 @@ repository = "https://github.com/renatobalbino/tatufm"
 readme = "README.md"
 keywords = ["file-manager", "tui", "linux", "terminal", "ratatui"]
 categories = ["command-line-utilities", "filesystem"]
-exclude = [".github", "packaging", "run.sh"]
+exclude = [".github", "docs", "packaging", "run.sh"]
 
 [[bin]]
 name = "tatu"
