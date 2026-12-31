@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Tatu
+GenericName=File Manager
+GenericName[pt_BR]=Gerenciador de Arquivos
+Comment=Terminal file manager with guardrails
+Comment[pt_BR]=Gerenciador de arquivos no terminal, com travas de segurança
+Exec=tatu
+Icon=system-file-manager
+Terminal=true
+Categories=System;FileTools;FileManager;ConsoleOnly;
+Keywords=files;folders;tui;

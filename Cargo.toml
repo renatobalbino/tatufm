@@ -1,0 +1,57 @@
+[package]
+name = "tatufm"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "A panel-based TUI file manager for Linux, with guardrails against deleting what matters"
+license = "MIT"
+repository = "https://github.com/renatobalbino/tatufm"
+readme = "README.md"
+keywords = ["file-manager", "tui", "linux", "terminal", "ratatui"]
+categories = ["command-line-utilities", "filesystem"]
+exclude = [".github", "packaging", "run.sh"]
+
+[[bin]]
+name = "tatu"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+[package.metadata.deb]
+name = "tatufm"
+maintainer = "Renato Balbino <403778+renatobalbino@users.noreply.github.com>"
+section = "utils"
+depends = "tar"
+recommends = "diffutils, file, less, xdg-utils"
+assets = [
+    ["target/release/tatu", "usr/bin/tatu", "755"],
+    ["packaging/tatu.desktop", "usr/share/applications/tatu.desktop", "644"],
+    ["README.md", "usr/share/doc/tatufm/README.md", "644"],
+]
+
+[package.metadata.generate-rpm]
+assets = [
+    { source = "target/release/tatu", dest = "/usr/bin/tatu", mode = "755" },
+    { source = "packaging/tatu.desktop", dest = "/usr/share/applications/tatu.desktop", mode = "644" },
+    { source = "LICENSE", dest = "/usr/share/licenses/tatufm/LICENSE", mode = "644" },
+]
+
+[package.metadata.generate-rpm.requires]
+tar = "*"
+
+[dependencies]
+base64 = "0.23.1"
+chrono = "0.4.46"
+glob = "0.3.4"
+libc = "0.2.192"
+md-5 = "0.11.0"
+ratatui = "0.30.2"
+sha2 = "0.11.3"
+trash = "5.4.2"
+zip = "9.10.1"
+
+[dev-dependencies]
+tempfile = "3.27.0"
