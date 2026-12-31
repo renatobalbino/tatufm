@@ -95,7 +95,7 @@ sudo dnf install ./tatufm-*.rpm      # Fedora
 
 ### Arch Linux and CachyOS
 
-Tatu is not on the AUR yet. After the first release, the
+Tatu is not on the AUR yet. Meanwhile, the
 [`PKGBUILD`](packaging/arch/PKGBUILD) builds a native package:
 
 ```sh
