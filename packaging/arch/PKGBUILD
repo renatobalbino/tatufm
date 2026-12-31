@@ -16,7 +16,7 @@ optdepends=('diffutils: compare files and folders'
 # C code bundled by some crates does not link with makepkg's LTO flags.
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('9c8c56601946dc4f8b90b228f836e1ff83b985d3e30284d5bb2964605877bc0d')
+sha256sums=('b6354f307f503b3b3c70d94f7d0dfff78befee37e6dc886eefbda12c452f8afb')
 
 prepare() {
   cd "$pkgname-$pkgver"
